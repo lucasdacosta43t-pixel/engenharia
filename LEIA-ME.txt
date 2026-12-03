@@ -1,0 +1,24 @@
+RHODES ENGENHARIA — SITE
+
+Conteúdo:
+- index.html: página principal
+- style.css: identidade visual e responsividade
+- script.js: menu mobile e ano automático
+- assets/logo-rhodes.webp: logotipo enviado
+
+VÍDEOS:
+Os vídeos já estão na pasta assets (versões comprimidas para a web, sem áudio, em loop):
+- hero-video.mp4       (vídeo principal do topo)
+- projeto-01.mp4       (vídeo de destaque)
+- projeto-02.mp4       (galeria)
+- projeto-03.mp4       (galeria)
+- projeto-04.mp4       (galeria)
+
+Para trocar um vídeo, substitua o arquivo com o mesmo nome. Os vídeos reproduzem automaticamente, sem áudio e em loop.
+
+CONTATOS:
+WhatsApp: +55 61 99501-3556
+Instagram: https://www.instagram.com/rhodes.engenhariadf/ (botão na seção de contato e link no rodapé)
+
+OBSERVAÇÃO:
+O texto institucional é propositalmente amplo porque ainda não foram informadas as especialidades específicas da Rhodes Engenharia. Ajuste a seção "Soluções" quando os serviços forem confirmados.
